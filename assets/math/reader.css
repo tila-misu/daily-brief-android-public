@@ -1,0 +1,14 @@
+@font-face{font-family:BriefKai;src:url("../brief-kai.ttf") format("truetype");font-display:swap}
+:root{color-scheme:light}html,body{margin:0;padding:0;background:transparent}
+body{color:#181819;font:17px/1.66 BriefKai,"Noto Serif CJK SC",serif;overflow-x:hidden}
+#content{display:flow-root;padding:0 0 2px;overflow-wrap:anywhere}
+h2{font:700 19px/1.4 BriefKai,"Noto Serif CJK SC",serif;margin:10px 0 4px}
+p{margin:0 0 9px;white-space:pre-wrap}
+.math-block{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:7px 6px;margin:2px 0 12px;border-radius:12px;background:#f4f4f5}
+.math-block .katex-display{margin:0;padding:2px 0;width:max-content;min-width:100%;text-align:center}
+.math-block .katex-display>.katex{display:inline-block}
+.math-inline{display:inline-block;max-width:100%;vertical-align:baseline}
+.math-inline>.katex{font-size:1.08em}
+.math-error{font-family:monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+
+::highlight(brief-excerpt){background:#dcecff;color:inherit}

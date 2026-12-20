@@ -1,0 +1,33 @@
+# Build outputs and environment-local files
+*.apk
+*.aab
+*.dex
+*.class
+*.zip
+*.tar.gz
+build/
+out/
+.gradle/
+.idea/
+*.iml
+local.properties
+.env
+.env.*
+# Never commit signing material, local state, credentials, or secrets.
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.kdbx
+*.pem
+*.key
+*keypass*
+*passphrase*
+keystore.properties
+signing.properties
+.android-signing-private/
+.private/
+.codex/
+.agents/
+.aws/
+.github-local/

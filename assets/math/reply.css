@@ -1,0 +1,51 @@
+@font-face{font-family:WenKai;src:url("../brief-kai.ttf") format("truetype");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;padding:9px 0;color:#18181b;background:#fff;font:16px/1.52 WenKai,serif}
+.turn{margin:0 0 10px;max-width:100%;overflow-wrap:anywhere}
+.speaker{display:block;margin:0 4px 3px;color:#59595d;font-size:12px}
+.bubble{padding:8px 11px;background:#f3f3f4;border-radius:17px;white-space:pre-wrap}
+.user{width:max-content;max-width:89%;margin-left:auto}
+.user .bubble{background:#b9e2ff}
+.user .speaker{text-align:right}
+.assistant .bubble{background:#fafafa;border:1px solid #efeff1}
+.formula-block{display:block;overflow-x:auto;margin:6px 0;white-space:normal;max-width:100%}
+.formula-error{font-family:monospace;font-size:.88em;white-space:pre-wrap}
+
+.paragraph-gap{display:block;height:.55em}
+.bubble strong{font-weight:700}
+.bubble :first-child{margin-top:0}
+.bubble :last-child{margin-bottom:0}
+.assistant .bubble{white-space:normal}
+.bubble p,.bubble ul,.bubble ol,.bubble blockquote,.bubble pre,.bubble hr,.table-scroll{margin:0 0 .65em}
+.bubble h1,.bubble h2,.bubble h3,.bubble h4,.bubble h5,.bubble h6{line-height:1.24;margin:.8em 0 .42em;font-weight:700}
+.bubble h1{font-size:1.42em}.bubble h2{font-size:1.27em}.bubble h3{font-size:1.15em}.bubble h4{font-size:1.06em}.bubble h5{font-size:1em}.bubble h6{font-size:.94em;color:#585a60}
+.bubble ul,.bubble ol{padding-inline-start:1.45em}.bubble li+li{margin-top:.17em}
+.bubble blockquote{padding:.32em .65em;background:#eef2ef;border-inline-start:3px solid #78988a;border-radius:4px;color:#43544c}
+.bubble :not(pre)>code{padding:.06em .23em;background:#eeeff0;border-radius:4px;font:.9em monospace}
+.bubble pre{padding:.62em .7em;border-radius:10px;background:#eeeef0;overflow:auto;line-height:1.5;white-space:pre}
+.bubble pre code{font:.86em/1.5 monospace}
+.table-scroll,.math-display{display:block;max-width:100%;overflow-x:auto}
+.bubble table{border-collapse:collapse;white-space:normal;min-width:100%;font-size:.9em}
+.bubble th,.bubble td{padding:.32em .48em;border:1px solid #e2e4e3;min-width:4em}
+.bubble th{background:#eff2f0;text-align:start}.bubble tr:nth-child(even) td{background:#f8f9f8}
+.bubble a{color:#285d4e;text-decoration:underline;text-underline-offset:.14em}
+.bubble hr{border:0;border-top:1px solid #e0e2e1}
+.bubble .task-item{list-style:none}.task-mark{margin-inline-end:.4em;color:#3f725c}
+.math-display{margin:.44em 0}.math-display .katex-display{margin:.25em 0}
+.bubble .image-label{color:#55595c}
+
+/* Keep small inline equations intact without changing the app font. */
+.bubble .katex {font-size:1.07em}
+.bubble .math-compact {display:inline-block;white-space:nowrap;vertical-align:baseline;max-width:100%}
+.math-display {display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:.14em 0}
+.math-display > .katex-display {width:max-content;min-width:100%;margin:.32em auto}
+.math-display > .katex-display > .katex {display:block;text-align:center}
+
+.assistant .bubble{border-radius:14px;background:#fafaf9;border:1px solid #e6e7e4}
+
+.user .user-quote{display:block;width:100%;contain:inline-size;min-width:0;max-width:100%;margin:.32em 0 0;padding:0 .55em;color:#66686c;font-size:.86em;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-inline-start:2px solid #c5c9ce;text-align:start;text-decoration:none}
+
+.user .reply-reference{background:transparent;border:0;border-inline-start:2px solid #a9c3d9;cursor:pointer;color:#36556c;font-family:inherit}
+.reply-reference-target .bubble{outline:2px solid #abceef;outline-offset:2px}
+.select-reply{position:fixed;z-index:10;border:1px solid #dce8f3;border-radius:22px;background:#eaf4ff;color:#224d6d;min-width:92px;min-height:40px;font:15px WenKai,serif;box-shadow:0 3px 12px #21374f26}
+.select-reply[hidden]{display:none}
